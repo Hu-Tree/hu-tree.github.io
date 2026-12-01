@@ -1,0 +1,16 @@
+{% comment %}
+  Renders _data/timeline.yml. Usage: {% include timeline.html %}
+  or {% include timeline.html limit=8 %} to show only the most recent entries.
+{% endcomment %}
+{% assign tl_limit = include.limit | default: site.data.timeline.size %}
+<ol class="timeline">
+  {% for item in site.data.timeline limit: tl_limit %}
+  <li class="timeline__item timeline__item--{{ item.kind | default: 'milestone' }}">
+    <span class="timeline__date">{{ item.date }}</span>
+    <div class="timeline__body">
+      <span class="timeline__title">{% if item.link %}<a href="{{ item.link | relative_url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</span>
+      {% if item.detail %}<span class="timeline__detail">{{ item.detail | markdownify | remove: '<p>' | remove: '</p>' }}</span>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>

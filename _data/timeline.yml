@@ -1,0 +1,100 @@
+# Home page timeline, newest first.
+# Fields: date (display text), title, detail (optional, markdown), link (optional),
+#         kind: milestone | research | teaching | talk  (controls the dot color)
+# To show only the most recent N entries, set `limit` where timeline.html is
+# included in _pages/about.md.
+
+- date: "Spring 2027"
+  title: "TA for 16.460 Algorithmic Human-Robot Interaction"
+  kind: teaching
+  link: /teaching/2027-spring-16460
+
+- date: "Oct 2026"
+  title: "Presented DEXOP at IROS 2026"
+  detail: "Lightning talk in Pittsburgh, PA"
+  kind: talk
+  link: /talks/2026-10-iros-dexop
+
+- date: "Sep 2026"
+  title: "TA for 2.004 Dynamics and Controls II"
+  kind: teaching
+  link: /teaching/2026-fall-2004
+
+- date: "Sep 2026"
+  title: "Started my MEng in Computer Science at MIT"
+  kind: milestone
+
+- date: "Jul 2026"
+  title: "Presented a poster at IEEE EMBC 2026"
+  detail: "Simultaneous noninvasive arterial and venous blood pressure measurement, Toronto"
+  kind: talk
+  link: /talks/2026-07-embc-poster
+
+- date: "Jun 2026"
+  title: "Joined the CLEAR Lab at MIT CSAIL"
+  detail: "Graduate researcher with Prof. Andreea Bobu"
+  kind: research
+
+# TODO: add the date DEXOP was accepted to IROS 2026
+# - date: "??? 2026"
+#   title: "DEXOP accepted to IROS 2026"
+#   kind: milestone
+#   link: /publication/DEXOP
+
+- date: "May 2026"
+  title: "Graduated from MIT"
+  detail: "BS in Mechanical Engineering and Computer Science"
+  kind: milestone
+
+- date: "May 2026"
+  title: "Talk at Analog Devices"
+  detail: "Co-presented the blood pressure device with Yuewei Liu"
+  kind: talk
+  link: /talks/2026-05-21-analog-devices
+
+- date: "Jan 2026"
+  title: "TA for 6.9600 MASLAB"
+  kind: teaching
+  link: /teaching/2026-iap-maslab
+
+- date: "Sep 2025"
+  title: "Grader for 18.404 Theory of Computation"
+  kind: teaching
+  link: /teaching/2025-fall-18404
+
+- date: "Sep 2025"
+  title: "DEXOP paper released on arXiv"
+  kind: milestone
+  link: /publication/DEXOP
+
+- date: "Jun 2025"
+  title: "DEXOP won Best Paper at the RSS 2025 Dexterous Manipulation Workshop"
+  kind: milestone
+
+- date: "Jan 2025"
+  title: "TA for 6.S186 Modern Robot Learning"
+  kind: teaching
+  link: /teaching/2025-iap-6s186
+
+- date: "Jun 2024"
+  title: "Joined the Improbable AI Group at MIT CSAIL"
+  detail: "Undergraduate researcher; started work on DEXOP"
+  kind: research
+
+- date: "Feb 2024"
+  title: "Joined the d'Arbeloff Lab at MIT"
+  detail: "Soft-robotic fall prevention for elderly patients"
+  kind: research
+
+- date: "Jan 2024"
+  title: "Second place in the MASLAB 2024 competition"
+  kind: milestone
+
+- date: "Jun 2023"
+  title: "Joined the SPARK Lab at MIT LIDS"
+  detail: "Undergraduate researcher"
+  kind: research
+
+- date: "Sep 2022"
+  title: "Started at MIT"
+  kind: milestone
